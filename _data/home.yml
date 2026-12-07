@@ -1,5 +1,5 @@
 hero:
-  headline: "<p>Let anyone from your community</p><p>Create tools for your community</p><p>Anywhere on the internet</p>"
+  headline: "<p>Create Members-Only</p><p>Tools & Resources</p><p>Anywhere on the Internet</p>"
   subhead: "<b>The Membership Card Protocol</b> is a secure way for communities to share resources and build trust.<br>It lets non-technical community leaders hand out digital cards that can be used to prove membership and access resources."
   cta_primary:
     label: "Try It Out"
@@ -45,7 +45,7 @@ qualifying_moment:
   body: "<p>The Membership Card Protocol is a project of <a href='https://relationalitylab.org'>Relationality Lab</a>, an organization working to help people who create community earn a living wage. It is an open source, grassroots project designed to make open source technologies accessible to community builders without deep technical expertise.</p><p>While this is currently a small passion project, we hope it can one day be governed by a coalition of open source contributors and community stewards.</p>"
 
 pillar_1:
-  heading: "Easily create shared resources anywhere on the internet"
+  heading: Members show a virtual card to get in
   bullets:
     - text: "Give community members a card. Anything your community makes can check for it."
     - text: "No accounts, no passwords, no complex API integrations, no single sign on, no central membership database."
@@ -61,7 +61,7 @@ pillar_1:
     - icon: /img/icon-checklist.png
       label: "Private docs and project management"
     - icon: /img/icon-pickaxe.png
-      label: "A members-only Minecraft server"
+      label: "A members-only game server"
     - icon: /img/icon-ballotbox.png
       label: "A voting system"
     - icon: /img/icon-car.png
